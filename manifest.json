@@ -1,0 +1,17 @@
+{
+  "name": "台灣銀行美金定存 ＆ IBKR 決策表",
+  "short_name": "美金IBKR決策",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
